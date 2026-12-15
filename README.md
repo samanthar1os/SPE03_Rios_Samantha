@@ -1,6 +1,6 @@
 # SPE03 – Planificación de CPU: Round Robin (RR)
 
-**Asignatura:** ITID452 Sistemas Operativos · **Docente:** José Naranjo · **Estudiante:** _Apellido Nombre_
+**Asignatura:** ITID452 Sistemas Operativos · **Docente:** José Naranjo · **Estudiante:** Samantha Rios
 
 Programa en C que simula el algoritmo de planificación **Round Robin** (apropiativo por quantum) e imprime el diagrama de Gantt, las métricas por proceso (Fin, Retorno, Espera, Respuesta) y sus promedios con dos decimales.
 
@@ -114,7 +114,7 @@ Respuesta promedio: 3.20
 
 ## Estructura del repositorio
 ```
-SPE03_Apellido_Nombre/
+SPE03_Rios Samantha/
 ├── rr.c          # código fuente
 ├── pruebas/      # archivos de entrada de los tres conjuntos
 ├── .gitignore    # excluye binarios
